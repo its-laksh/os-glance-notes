@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Monochrome O' silhouette for Android themed icons -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M51,33C63.15,33 73,42.4 73,54C73,65.6 63.15,75 51,75C38.85,75 29,65.6 29,54C29,42.4 38.85,33 51,33ZM51,42.2C44.2,42.2 38.8,47.4 38.8,54C38.8,60.6 44.2,65.8 51,65.8C57.8,65.8 63.2,60.6 63.2,54C63.2,47.4 57.8,42.2 51,42.2Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M75.5,33.5C78.2,33.5 80,35.4 80,38.2C80,42.6 77.2,46.6 73.2,48.6C72.4,49 71.7,48.3 72.1,47.4C73.3,45.1 73.8,43.2 73.8,41.6C72.2,40.9 71.2,39.4 71.2,37.6C71.2,35.2 73.1,33.5 75.5,33.5Z" />
+</vector>
