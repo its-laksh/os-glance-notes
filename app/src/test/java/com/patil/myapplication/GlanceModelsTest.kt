@@ -31,7 +31,7 @@ class GlanceModelsTest {
 
     @Test
     fun wallPresetsContainExpandedFontsBoxesAndColors() {
-        assertEquals(10, WallFontStyle.entries.size)
+        assertEquals(11, WallFontStyle.entries.size)
         assertEquals(9, HighlightBoxStyle.entries.size)
         assertEquals(16, WallPresets.gradients.size)
         assertEquals(16, WallPresets.solids.size)

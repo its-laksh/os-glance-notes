@@ -24,6 +24,7 @@ import com.patil.myapplication.model.AppThemeMode
 import com.patil.myapplication.model.WallpaperTarget
 import com.patil.myapplication.ui.components.CheckMarkIcon
 import com.patil.myapplication.ui.components.CloseCrossIcon
+import com.patil.myapplication.ui.theme.AttractiveFontFamily
 import com.patil.myapplication.ui.theme.LocalGlanceColors
 
 @Composable
@@ -70,7 +71,7 @@ fun SettingsScreen(
                 }
                 Text(
                     text = "Settings",
-                    fontFamily = FontFamily.Serif,
+                    fontFamily = AttractiveFontFamily,
                     fontSize = 24.sp,
                     color = colors.inkPrimary
                 )
@@ -255,7 +256,7 @@ fun SettingsScreen(
         AlertDialog(
             onDismissRequest = { showImportDialog = false },
             containerColor = colors.surface,
-            title = { Text("Restore Backup", fontFamily = FontFamily.Serif, fontSize = 22.sp) },
+            title = { Text("Restore Backup", fontFamily = AttractiveFontFamily, fontSize = 22.sp) },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                     OutlinedTextField(
@@ -298,7 +299,7 @@ fun SettingsScreen(
         AlertDialog(
             onDismissRequest = { showResetConfirm = false },
             containerColor = colors.surface,
-            title = { Text("Reset all walls?", fontFamily = FontFamily.Serif, fontSize = 22.sp) },
+            title = { Text("Reset all walls?", fontFamily = AttractiveFontFamily, fontSize = 22.sp) },
             text = { Text("This replaces your current walls with the starter Home, Work, and Shopping walls.") },
             confirmButton = {
                 Button(

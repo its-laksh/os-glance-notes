@@ -28,6 +28,7 @@ import com.patil.myapplication.model.NoteWall
 import com.patil.myapplication.model.WallpaperTarget
 import com.patil.myapplication.ui.components.CheckMarkIcon
 import com.patil.myapplication.ui.components.LockScreenPreview
+import com.patil.myapplication.ui.theme.AttractiveFontFamily
 import com.patil.myapplication.ui.theme.LocalGlanceColors
 import kotlin.random.Random
 
@@ -162,7 +163,7 @@ fun ApplySuccessOverlay(
 
                 Text(
                     text = targetHeading,
-                    fontFamily = FontFamily.Serif,
+                    fontFamily = AttractiveFontFamily,
                     fontSize = 29.sp,
                     color = colors.inkPrimary,
                     textAlign = TextAlign.Center
@@ -215,7 +216,7 @@ fun ApplySuccessOverlay(
             title = {
                 Text(
                     text = "Wallpaper not updating?",
-                    fontFamily = FontFamily.Serif,
+                    fontFamily = AttractiveFontFamily,
                     fontSize = 22.sp,
                     color = colors.inkPrimary
                 )

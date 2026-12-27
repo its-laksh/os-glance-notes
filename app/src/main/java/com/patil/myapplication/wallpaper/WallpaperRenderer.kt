@@ -13,6 +13,8 @@ import android.text.StaticLayout
 import android.text.TextPaint
 import android.util.DisplayMetrics
 import android.view.WindowManager
+import androidx.core.content.res.ResourcesCompat
+import com.patil.myapplication.R
 import com.patil.myapplication.model.*
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
@@ -62,7 +64,7 @@ object WallpaperRenderer {
             return bitmap
         }
 
-        val typeface = resolveTypeface(theme.fontStyle)
+        val typeface = resolveTypeface(context, theme.fontStyle)
         val prefersLightInk = WallPresets.prefersLightInk(theme)
         val horizontalMargin = 96f * scale
         val maxContentWidth = (width - horizontalMargin * 2).toInt().coerceAtLeast(100)
@@ -71,7 +73,8 @@ object WallpaperRenderer {
         // Optional Wall Title above notes
         if (theme.showWallTitleOnWall) {
             val titlePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
-                this.typeface = Typeface.create(Typeface.SERIF, Typeface.ITALIC)
+                this.typeface = ResourcesCompat.getFont(context, R.font.attractive_italic)
+                    ?: Typeface.create(Typeface.SERIF, Typeface.ITALIC)
                 textSize = 44f * scale
                 color = if (prefersLightInk) Color.argb(215, 255, 255, 255) else Color.argb(200, 28, 26, 24)
                 if (theme.boxStyle == HighlightBoxStyle.PLAIN_TEXT && prefersLightInk) {
@@ -305,9 +308,11 @@ object WallpaperRenderer {
         }
     }
 
-    private fun resolveTypeface(style: WallFontStyle): Typeface {
+    private fun resolveTypeface(context: Context, style: WallFontStyle): Typeface {
         return when (style) {
             WallFontStyle.CLEAN_SANS -> Typeface.create("sans-serif-medium", Typeface.NORMAL)
+            WallFontStyle.ATTRACTIVE -> ResourcesCompat.getFont(context, R.font.attractive_regular)
+                ?: Typeface.create("sans-serif", Typeface.NORMAL)
             WallFontStyle.EDITORIAL_SERIF -> Typeface.create(Typeface.SERIF, Typeface.NORMAL)
             WallFontStyle.SERIF_BOLD -> Typeface.create(Typeface.SERIF, Typeface.BOLD)
             WallFontStyle.BOLD_CAPS -> Typeface.create("sans-serif-black", Typeface.BOLD)

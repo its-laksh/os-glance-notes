@@ -37,6 +37,7 @@ import com.patil.myapplication.ui.components.CloseCrossIcon
 import com.patil.myapplication.ui.components.LockApplyIcon
 import com.patil.myapplication.ui.components.LockScreenPreview
 import com.patil.myapplication.ui.components.PhotoGalleryIcon
+import com.patil.myapplication.ui.theme.AttractiveFontFamily
 import com.patil.myapplication.ui.theme.LocalGlanceColors
 import java.io.File
 
@@ -114,7 +115,7 @@ fun WallCustomizerScreen(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
                         text = "Make it yours",
-                        fontFamily = FontFamily.Serif,
+                        fontFamily = AttractiveFontFamily,
                         fontSize = 22.sp,
                         color = colors.inkPrimary
                     )
@@ -533,6 +534,7 @@ private fun TypographyAndBoxControls(
             WallFontStyle.entries.forEach { font ->
                 val selected = theme.fontStyle == font
                 val family = when (font) {
+                    WallFontStyle.ATTRACTIVE -> AttractiveFontFamily
                     WallFontStyle.EDITORIAL_SERIF,
                     WallFontStyle.SERIF_BOLD,
                     WallFontStyle.ITALIC_SERIF -> FontFamily.Serif

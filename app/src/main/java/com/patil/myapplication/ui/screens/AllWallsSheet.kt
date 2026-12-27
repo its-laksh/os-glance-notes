@@ -28,6 +28,7 @@ import com.patil.myapplication.ui.components.AddPlusIcon
 import com.patil.myapplication.ui.components.CloseCrossIcon
 import com.patil.myapplication.ui.components.LockScreenPreview
 import com.patil.myapplication.ui.components.MoreDotsIcon
+import com.patil.myapplication.ui.theme.AttractiveFontFamily
 import com.patil.myapplication.ui.theme.LocalGlanceColors
 
 @Composable
@@ -87,7 +88,7 @@ fun AllWallsScreen(
                             append("every part of life.")
                         }
                     },
-                    fontFamily = FontFamily.Serif,
+                    fontFamily = AttractiveFontFamily,
                     fontSize = 27.sp,
                     lineHeight = 32.sp,
                     color = colors.inkPrimary
@@ -130,7 +131,7 @@ fun AllWallsScreen(
                         ) {
                             Text(
                                 text = wall.name,
-                                fontFamily = FontFamily.Serif,
+                                fontFamily = AttractiveFontFamily,
                                 fontSize = 18.sp,
                                 color = if (isSelected) colors.accent else colors.inkPrimary,
                                 maxLines = 1,

@@ -32,6 +32,7 @@ data class SolidPreset(
 
 enum class WallFontStyle(val label: String) {
     CLEAN_SANS("Clean Sans"),
+    ATTRACTIVE("Attractive"),
     EDITORIAL_SERIF("Editorial"),
     SERIF_BOLD("Serif Bold"),
     BOLD_CAPS("Bold Caps"),

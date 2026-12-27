@@ -47,7 +47,9 @@ import com.patil.myapplication.model.GlanceAppState
 import com.patil.myapplication.model.NoteItem
 import com.patil.myapplication.model.NoteWall
 import com.patil.myapplication.ui.components.*
+import com.patil.myapplication.ui.theme.AttractiveFontFamily
 import com.patil.myapplication.ui.theme.LocalGlanceColors
+import com.patil.myapplication.ui.theme.LovelaceFontFamily
 import kotlin.math.roundToInt
 
 @Composable
@@ -101,8 +103,9 @@ fun MainEditorScreen(
                 Text(
                     text = "O's glance notes",
                     color = colors.inkPrimary,
-                    fontSize = 19.sp,
-                    fontWeight = FontWeight.SemiBold,
+                    fontFamily = LovelaceFontFamily,
+                    fontSize = 20.sp,
+                    fontWeight = FontWeight.Normal,
                     modifier = Modifier.weight(1f)
                 )
                 IconButton(onClick = onQuickPickPhoto) {
@@ -164,7 +167,7 @@ fun MainEditorScreen(
                         ) {
                             Text(
                                 text = wall.name,
-                                fontFamily = FontFamily.Serif,
+                                fontFamily = AttractiveFontFamily,
                                 fontSize = 25.sp,
                                 color = if (isSelected) colors.inkPrimary else colors.inkMuted,
                                 fontWeight = if (isSelected) FontWeight.Normal else FontWeight.Light
@@ -547,6 +550,7 @@ private fun NoteChecklistRow(
                         .focusRequester(focusRequester)
                         .onFocusChanged { onFocusChange(it.isFocused) },
                     textStyle = TextStyle(
+                        fontFamily = AttractiveFontFamily,
                         color = if (note.isDone) colors.inkMuted else colors.inkPrimary,
                         fontSize = 16.sp,
                         lineHeight = 22.sp,
@@ -689,7 +693,7 @@ fun WallNameDialog(
         title = {
             Text(
                 text = title,
-                fontFamily = FontFamily.Serif,
+                fontFamily = AttractiveFontFamily,
                 fontSize = 22.sp,
                 color = colors.inkPrimary
             )

@@ -31,6 +31,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.patil.myapplication.model.*
+import com.patil.myapplication.ui.theme.AttractiveFontFamily
 import java.io.File
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -200,7 +201,7 @@ fun LockScreenPreview(
                         text = wall.name,
                         color = clockColor.copy(alpha = 0.85f),
                         fontSize = (12f * scaleFactor).sp,
-                        fontFamily = FontFamily.Serif,
+                        fontFamily = AttractiveFontFamily,
                         fontStyle = FontStyle.Italic,
                         textAlign = textAlign,
                         modifier = Modifier
@@ -265,6 +266,7 @@ private fun PreviewNoteBubble(
 ) {
     val baseFontSize = (theme.textSize.spValue * 0.62f * scaleFactor).coerceAtLeast(5.2f).sp
     val fontFamily = when (theme.fontStyle) {
+        WallFontStyle.ATTRACTIVE -> AttractiveFontFamily
         WallFontStyle.CLEAN_SANS,
         WallFontStyle.BOLD_CAPS,
         WallFontStyle.CONDENSED,
